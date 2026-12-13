@@ -1,12 +1,12 @@
 {
   "username": "JuniorOliveiraj",
-  "generated_at": "2026-12-12T22:16:28Z",
+  "generated_at": "2026-12-13T21:43:14Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 1212,
-  "active_days": 212,
+  "total_contributions": 1188,
+  "active_days": 208,
   "avg_per_active_day": 5.7,
   "current_streak": {
     "length": 44,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 87
+      "total": 62
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 47
+      "total": 48
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 11,
-      "level": 2
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-12-13",
-      "count": 5,
-      "level": 1
-    },
     {
       "date": "2025-12-14",
       "count": 31,
@@ -1929,8 +1894,13 @@
     },
     {
       "date": "2026-12-12",
-      "count": 1,
+      "count": 2,
       "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "level": 0
     }
   ]
 }
